@@ -1,0 +1,1 @@
+# 49-Thermometer-based-on-RF24-Translator-
